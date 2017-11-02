@@ -64,4 +64,4 @@ Process calls `A[x]` where `A` is not defined, will be treated as if the definit
 
 Another important restriction: the free names of the body of a definition **have to be bound by the definition's head!** This means that the definition `A[x] := x(y).(z<y> | A[y])` is not valid because `z` occurs free in the body but is not in the argument list. To fix the definition you have to include it as in `A[x,z] := x(y).(z<y> | A[y,z])`.
 
-Names that are not bound by restrictions in the initial term are considered global names. The may or may not be included in the graphical representation of the communication topology depending on the setting "View globals" which can be toggled using the corresponding button in the toolbar.
+Names that are not bound by restrictions in the initial term are considered global names. The may or may not be included in the graphical representation of the communication topology depending on the setting "View globals" which can be toggled using the corresponding button <img src="img/show-globals.png" height="22px"> in the toolbar.
