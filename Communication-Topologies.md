@@ -32,5 +32,6 @@ The colour of the box reflects the process identifier running in that node.
 Colours are automatically assigned to process identifiers, and you can inspect the mapping by selecting the "Legend" tab of the source code sidebar.
 For the example above:
 
+<p align="center">
 <img src="img/example-legend.png" width="250px">
-
+</p>
