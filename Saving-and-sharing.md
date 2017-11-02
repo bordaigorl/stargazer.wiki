@@ -1,7 +1,7 @@
 Stargazer cannot save your programs by itself, it runs entirely on your browser and every time you close it you loose your changes.
 There are three ways by which you can save and share your programs:
 
-1. Via [Gists][gists] **recommended**
+1. Via [Gists][gists] (**recommended**)
 2. Via `.stargazer` files
 3. Via program-embedding links
 
@@ -54,7 +54,9 @@ You can then load the file through the "Open suite" dialog.
 
 By selecting "Share as link" from the share menu <img src="img/share-button.png" align="top" width="22px"> you will get a link you can share.
 In case the suite is stored as a gist you get a link pointing to the gist.
-If you select a specific program of the suite you get a link with the `program` url parameter set to and encoded version of the source code; sharing this will make sure that exactly the same program will be loaded by opening the link, as opposed to the gist version where changing the gist may change the program.
+By appending `#NameOfProgram` to the url, you can have a link that opens the suite at the gist and selects the corresponding program instead of the default.
+
+In the "Share as link" dialog, if you select a specific program of the suite you get a link with the `program` url parameter set to and encoded version of the source code; sharing this will make sure that exactly the same program will be loaded by opening the link, as opposed to the gist version where changing the gist may change the program.
 
 
 
