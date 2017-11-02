@@ -17,9 +17,9 @@ Intuitively, there is an edge between a thread and each of the channels it curre
 
 For example:
 
-<center>
+<p align="center">
 <img src="img/example-topology.png" width="200px">
-</center>
+</p>
 
 is the communication topology of the term
 
