@@ -17,7 +17,9 @@ Intuitively, there is an edge between a thread and each of the channels it curre
 
 For example:
 
-<img src="img/example-topology.png" width="200px" style="margin:auto;display:block">
+<center>
+<img src="img/example-topology.png" width="200px">
+</center>
 
 is the communication topology of the term
 
@@ -30,5 +32,5 @@ The colour of the box reflects the process identifier running in that node.
 Colours are automatically assigned to process identifiers, and you can inspect the mapping by selecting the "Legend" tab of the source code sidebar.
 For the example above:
 
-<img src="img/example-legend.png" width="250px" style="margin:auto;display:block">
+<img src="img/example-legend.png" width="250px">
 
