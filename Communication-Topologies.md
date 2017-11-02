@@ -15,6 +15,20 @@ and connecting the node of a name `x` and the one of a process `A[y1,…,yn]`
 if and only if some `yi` is `x` (i.e. if `x` occurs free in the process).
 Intuitively, there is an edge between a thread and each of the channels it currently knows (that is, the channels currently bound to its local variables).
 
+For example:
+
+[[img/example-topology.png]]
+
+is the communication topology of the term
+
+```
+νnext_0,data_0,master_0.( M[master_0,next_0] | S[next_0,master_0,data_0] | T[next_0] )
+```
+
 In Stargazer, thread nodes are represented by boxes and name nodes by dots.
 The colour of the box reflects the process identifier running in that node.
 Colours are automatically assigned to process identifiers, and you can inspect the mapping by selecting the "Legend" tab of the source code sidebar.
+For the example above:
+
+[[img/example-legend.png]]
+
