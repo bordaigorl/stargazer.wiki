@@ -22,7 +22,7 @@ For example:
 is the communication topology of the term
 
 ```
-νnext_0,data_0,master_0.( M[master_0,next_0] | S[next_0,master_0,data_0] | T[next_0] )
+new next_0,data_0,master_0.( M[master_0,next_0] | S[next_0,master_0,data_0] | T[next_0] )
 ```
 
 In Stargazer, thread nodes are represented by boxes and name nodes by dots.
