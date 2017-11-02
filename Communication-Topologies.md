@@ -7,7 +7,7 @@ By using structural congruence, one can always present a process in *standard fo
 ```
 
 In this form, every name is disambiguated, and all the parallel components are *sequential processes* `Ai[…]` (i.e. processes that are not parallel compositions themselves and are ready to execute an action).
-You can interpret a standard form as the runtime configuration of a system where each `x1,…,xn` is an instance of a channel, and each thread `Ai[y1,…,yn]` is executing a program location `Ai` with local variables bound to channels `[y1,…,yn]`. 
+You can interpret a standard form as the runtime configuration of a system where each `xi` is an instance of a channel, and each thread `Ai[y1,…,yn]` is executing a program location `Ai` with local variables bound to channels `[y1,…,yn]`. 
 
 Stargazer presents terms in graphical form. This graphics are a visualisation of what is called the *communication topology* of the system (aka *network*).
 The communication topology (topology for short) is obtained from a standard form by simply creating a node for each name and for each sequential process,
